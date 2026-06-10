@@ -86,7 +86,7 @@ The result is a professional, deployment-ready website that supports CMED Innova
 
 A clean and responsive business website experience designed to present CMED Innovation’s services, mission, and technology-focused positioning.
 
-![CMED Innovation Website](assets/landing.png)
+![CMED Innovation Website](assets/landingPage.png)
 
 ---
 
